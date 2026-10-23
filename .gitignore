@@ -1,0 +1,21 @@
+# Virtual Environment
+venv/
+.venv/
+
+# Python bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Database persistence files (per instructions, do not include in submission)
+db/*.json
+*.sqlite3
+
+# Export files
+out/*.txt
+
+# IDE / OS files
+.vscode/
+.idea/
+*.swp
+*.DS_Store
